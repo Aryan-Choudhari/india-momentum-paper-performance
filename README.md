@@ -9,7 +9,7 @@ Last verified valuation: **2026-12-03**. Current through the latest signal date.
 | Paper maximum drawdown across recorded marks | 0.00% |
 | Post-baseline valuations | 3 |
 
-![Paper performance and benchmark](performance.svg)
+**[Open the interactive performance chart](https://aryan-choudhari.github.io/india-momentum-paper-performance/)** · [Static chart](performance.svg)
 
 [Download aggregate history](history.csv) · [Dated protocol fingerprint](https://gist.github.com/Aryan-Choudhari/06878ce04af0cc3d1eb2dda0a6346699)
 

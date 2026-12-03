@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India momentum paper performance</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#5d687a;--grid:#e4e9ef;--paper:#087e8b;--index:#a55718}
+body{font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);max-width:1040px;margin:32px auto;padding:0 18px;background:#fff}
+h1{font-size:1.55rem;margin:0}.sub{color:var(--muted);margin:.25rem 0 1rem}.legend{display:flex;gap:22px;margin:0 0 8px;font-size:.9rem}.key:before{content:"";display:inline-block;width:12px;height:3px;vertical-align:middle;margin-right:7px;background:var(--paper)}.key.index:before{background:var(--index)}
+.chart-wrap{position:relative;border:1px solid var(--grid);border-radius:10px;padding:8px 8px 2px;touch-action:pan-y}svg{width:100%;height:auto;display:block;overflow:visible}.axis{font-size:12px;fill:var(--muted)}.tooltip{position:absolute;display:none;z-index:2;pointer-events:none;background:#172033;color:#fff;padding:9px 12px;border-radius:7px;font-size:13px;line-height:1.45;white-space:nowrap;box-shadow:0 3px 15px #0003}.tooltip b{display:block;margin-bottom:3px}.foot{font-size:.88rem;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+<h1>Forward paper performance</h1>
+<p class="sub" id="range">Loading verified daily valuations…</p>
+<div class="legend"><span class="key">Paper portfolio</span><span class="key index">Nifty 500 price index</span></div>
+<div class="chart-wrap" id="wrap">
+  <svg id="chart" viewBox="0 0 820 440" role="img" aria-label="Interactive chart of paper portfolio and Nifty 500 performance rebased to 100"></svg>
+  <div class="tooltip" id="tip" aria-live="polite"></div>
+</div>
+<p class="foot">Hover over the chart on desktop, or tap it on a phone, to see the date, indexed values, return and paper drawdown. Both series start at 100 on the reconciled November 30, 2026 close. Values include verified sessions only.</p>
+<p class="foot">The paper account uses next-session NSE VWAP and 10 bps modeled slippage per side. Brokerage, taxes, dividend cash and adjustments to held shares for corporate actions are excluded. The benchmark is the Nifty 500 price index. <a href="history.csv">Download the dated data</a>.</p>
+<script>
+const NS='http://www.w3.org/2000/svg',svg=document.querySelector('#chart'),wrap=document.querySelector('#wrap'),tip=document.querySelector('#tip');
+const el=(tag,attrs,text)=>{const n=document.createElementNS(NS,tag);Object.keys(attrs).forEach(k=>n.setAttribute(k,attrs[k]));if(text)n.textContent=text;svg.appendChild(n);return n};
+function show(rows,xs,event){const box=svg.getBoundingClientRect(),local=(event.clientX-box.left)*820/box.width;let i=0;for(let j=1;j<xs.length;j++)if(Math.abs(xs[j]-local)<Math.abs(xs[i]-local))i=j;const r=rows[i],ret=v=>(v-100).toFixed(2)+'%';tip.innerHTML='<b>'+r.date+'</b>Paper: '+r.paper.toFixed(2)+' ('+ret(r.paper)+')<br>Nifty 500: '+r.index.toFixed(2)+' ('+ret(r.index)+')<br>Paper drawdown: '+r.dd.toFixed(2)+'%';tip.style.display='block';const wr=wrap.getBoundingClientRect();let left=event.clientX-wr.left+12,top=event.clientY-wr.top+12;if(left+tip.offsetWidth>wr.width)left=event.clientX-wr.left-tip.offsetWidth-12;if(top+tip.offsetHeight>wr.height)top=event.clientY-wr.top-tip.offsetHeight-12;tip.style.left=Math.max(4,left)+'px';tip.style.top=Math.max(4,top)+'px'}
+fetch('history.csv').then(r=>{if(!r.ok)throw Error('history.csv unavailable');return r.text()}).then(text=>{const lines=text.trim().split(/\r?\n/),rows=lines.slice(1).map(line=>{const a=line.split(',');return{date:a[0],paper:+a[1],index:+a[2],dd:+a[3]}});if(!rows.length)throw Error('No verified valuations yet');document.querySelector('#range').textContent=rows[0].date+' to '+rows[rows.length-1].date+' · '+rows.length+' verified daily valuations';const vals=rows.flatMap(r=>[r.paper,r.index]),lo=Math.min(...vals),hi=Math.max(...vals),pad=Math.max(2,(hi-lo)*.1),min=lo-pad,max=hi+pad,L=78,R=790,T=48,B=370,xs=rows.map((r,i)=>L+(R-L)*i/Math.max(1,rows.length-1)),y=v=>B-(v-min)/(max-min)*(B-T);for(let i=0;i<5;i++){const v=min+(max-min)*i/4,yy=y(v);el('line',{x1:L,y1:yy,x2:R,y2:yy,stroke:'#e4e9ef'});el('text',{x:L-10,y:yy+4,'text-anchor':'end',class:'axis'},v.toFixed(1))}const idx=[0,Math.floor((rows.length-1)/2),rows.length-1];idx.forEach((n,j)=>el('text',{x:xs[n],y:402,'text-anchor':j===0?'start':j===2?'end':'middle',class:'axis'},rows[n].date));[['paper','#087e8b'],['index','#a55718']].forEach(pair=>{const points=rows.map((r,i)=>xs[i]+','+y(r[pair[0]] )).join(' ');el('polyline',{points:points,fill:'none',stroke:pair[1],'stroke-width':3,'stroke-linejoin':'round','stroke-linecap':'round'})});el('rect',{x:L,y:T,width:R-L,height:B-T,fill:'transparent',tabindex:'0','aria-label':'Hover or tap to inspect a valuation'});svg.addEventListener('pointermove',e=>show(rows,xs,e));svg.addEventListener('pointerdown',e=>{show(rows,xs,e);e.preventDefault()});svg.addEventListener('pointerleave',()=>{tip.style.display='none'})}).catch(e=>{document.querySelector('#range').textContent='Could not load chart data: '+e.message});
+</script>
+</body>
+</html>
