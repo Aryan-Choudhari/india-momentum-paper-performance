@@ -14,110 +14,117 @@
 <text x="64" y="120.25" font-size="11" text-anchor="end">104.06</text>
 <line x1="72" y1="65.00" x2="692" y2="65.00" stroke="#e1e6eb"/>
 <text x="64" y="69.00" font-size="11" text-anchor="end">106.22</text>
-<polyline points="72.00,212.40 108.47,147.23 144.94,101.61 181.41,100.43 217.88,103.33 327.29,84.84 363.76,90.14 400.24,87.76 436.71,108.04 473.18,128.38 582.59,138.39 619.06,130.87 655.53,156.54 692.00,147.99" fill="none" stroke="#087e8b" stroke-width="2.4"/>
+<polyline points="72.00,212.40 106.44,147.23 140.89,101.61 175.33,100.43 209.78,103.33 313.11,84.84 347.56,90.14 382.00,87.76 416.44,108.04 450.89,128.38 554.22,138.39 588.67,130.87 623.11,156.54 657.56,147.99 692.00,140.79" fill="none" stroke="#087e8b" stroke-width="2.4"/>
 <circle cx="72.00" cy="212.40" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-11-30
 Paper portfolio: 100.00
 Return: +0.00%
 Drawdown: 0.00%</title></circle>
-<circle cx="108.47" cy="147.23" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-01
+<circle cx="106.44" cy="147.23" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-01
 Paper portfolio: 102.75
 Return: +2.75%
 Drawdown: 0.00%</title></circle>
-<circle cx="144.94" cy="101.61" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-02
+<circle cx="140.89" cy="101.61" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-02
 Paper portfolio: 104.67
 Return: +4.67%
 Drawdown: 0.00%</title></circle>
-<circle cx="181.41" cy="100.43" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-03
+<circle cx="175.33" cy="100.43" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-03
 Paper portfolio: 104.72
 Return: +4.72%
 Drawdown: 0.00%</title></circle>
-<circle cx="217.88" cy="103.33" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-04
+<circle cx="209.78" cy="103.33" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-04
 Paper portfolio: 104.60
 Return: +4.60%
 Drawdown: -0.12%</title></circle>
-<circle cx="327.29" cy="84.84" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-07
+<circle cx="313.11" cy="84.84" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-07
 Paper portfolio: 105.38
 Return: +5.38%
 Drawdown: 0.00%</title></circle>
-<circle cx="363.76" cy="90.14" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-08
+<circle cx="347.56" cy="90.14" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-08
 Paper portfolio: 105.16
 Return: +5.16%
 Drawdown: -0.21%</title></circle>
-<circle cx="400.24" cy="87.76" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-09
+<circle cx="382.00" cy="87.76" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-09
 Paper portfolio: 105.26
 Return: +5.26%
 Drawdown: -0.12%</title></circle>
-<circle cx="436.71" cy="108.04" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-10
+<circle cx="416.44" cy="108.04" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-10
 Paper portfolio: 104.40
 Return: +4.40%
 Drawdown: -0.93%</title></circle>
-<circle cx="473.18" cy="128.38" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-11
+<circle cx="450.89" cy="128.38" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-11
 Paper portfolio: 103.54
 Return: +3.54%
 Drawdown: -1.74%</title></circle>
-<circle cx="582.59" cy="138.39" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-14
+<circle cx="554.22" cy="138.39" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-14
 Paper portfolio: 103.12
 Return: +3.12%
 Drawdown: -2.14%</title></circle>
-<circle cx="619.06" cy="130.87" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-15
+<circle cx="588.67" cy="130.87" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-15
 Paper portfolio: 103.44
 Return: +3.44%
 Drawdown: -1.84%</title></circle>
-<circle cx="655.53" cy="156.54" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-16
+<circle cx="623.11" cy="156.54" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-16
 Paper portfolio: 102.36
 Return: +2.36%
 Drawdown: -2.87%</title></circle>
-<circle cx="692.00" cy="147.99" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-17
+<circle cx="657.56" cy="147.99" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-17
 Paper portfolio: 102.72
 Return: +2.72%
 Drawdown: -2.53%</title></circle>
-<circle cx="692.00" cy="147.99" r="3" fill="#087e8b"/>
+<circle cx="692.00" cy="140.79" r="5" fill="#087e8b" fill-opacity="0.01" stroke="none"><title>2026-12-18
+Paper portfolio: 103.02
+Return: +3.02%
+Drawdown: -2.24%</title></circle>
+<circle cx="692.00" cy="140.79" r="3" fill="#087e8b"/>
 <text x="72" y="316" fill="#087e8b" font-size="13">Paper portfolio</text>
-<polyline points="72.00,212.40 108.47,226.11 144.94,245.02 181.41,245.51 217.88,243.86 327.29,227.27 363.76,222.34 400.24,220.38 436.71,239.42 473.18,228.21 582.59,228.61 619.06,230.81 655.53,250.16 692.00,247.42" fill="none" stroke="#a55718" stroke-width="2.4"/>
+<polyline points="72.00,212.40 106.44,226.11 140.89,245.02 175.33,245.51 209.78,243.86 313.11,227.27 347.56,222.34 382.00,220.38 416.44,239.42 450.89,228.21 554.22,228.61 588.67,230.81 623.11,250.16 657.56,247.42 692.00,238.43" fill="none" stroke="#a55718" stroke-width="2.4"/>
 <circle cx="72.00" cy="212.40" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-11-30
 Nifty 500 price index: 100.00
 Return: +0.00%</title></circle>
-<circle cx="108.47" cy="226.11" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-01
+<circle cx="106.44" cy="226.11" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-01
 Nifty 500 price index: 99.42
 Return: -0.58%</title></circle>
-<circle cx="144.94" cy="245.02" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-02
+<circle cx="140.89" cy="245.02" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-02
 Nifty 500 price index: 98.62
 Return: -1.38%</title></circle>
-<circle cx="181.41" cy="245.51" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-03
+<circle cx="175.33" cy="245.51" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-03
 Nifty 500 price index: 98.60
 Return: -1.40%</title></circle>
-<circle cx="217.88" cy="243.86" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-04
+<circle cx="209.78" cy="243.86" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-04
 Nifty 500 price index: 98.67
 Return: -1.33%</title></circle>
-<circle cx="327.29" cy="227.27" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-07
+<circle cx="313.11" cy="227.27" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-07
 Nifty 500 price index: 99.37
 Return: -0.63%</title></circle>
-<circle cx="363.76" cy="222.34" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-08
+<circle cx="347.56" cy="222.34" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-08
 Nifty 500 price index: 99.58
 Return: -0.42%</title></circle>
-<circle cx="400.24" cy="220.38" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-09
+<circle cx="382.00" cy="220.38" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-09
 Nifty 500 price index: 99.66
 Return: -0.34%</title></circle>
-<circle cx="436.71" cy="239.42" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-10
+<circle cx="416.44" cy="239.42" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-10
 Nifty 500 price index: 98.86
 Return: -1.14%</title></circle>
-<circle cx="473.18" cy="228.21" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-11
+<circle cx="450.89" cy="228.21" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-11
 Nifty 500 price index: 99.33
 Return: -0.67%</title></circle>
-<circle cx="582.59" cy="228.61" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-14
+<circle cx="554.22" cy="228.61" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-14
 Nifty 500 price index: 99.32
 Return: -0.68%</title></circle>
-<circle cx="619.06" cy="230.81" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-15
+<circle cx="588.67" cy="230.81" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-15
 Nifty 500 price index: 99.22
 Return: -0.78%</title></circle>
-<circle cx="655.53" cy="250.16" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-16
+<circle cx="623.11" cy="250.16" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-16
 Nifty 500 price index: 98.41
 Return: -1.59%</title></circle>
-<circle cx="692.00" cy="247.42" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-17
+<circle cx="657.56" cy="247.42" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-17
 Nifty 500 price index: 98.52
 Return: -1.48%</title></circle>
-<circle cx="692.00" cy="247.42" r="3" fill="#a55718"/>
+<circle cx="692.00" cy="238.43" r="5" fill="#a55718" fill-opacity="0.01" stroke="none"><title>2026-12-18
+Nifty 500 price index: 98.90
+Return: -1.10%</title></circle>
+<circle cx="692.00" cy="238.43" r="3" fill="#a55718"/>
 <text x="262" y="316" fill="#a55718" font-size="13">Nifty 500 price index</text>
 <text x="72" y="292" font-size="11">2026-11-30</text>
-<text x="692" y="292" font-size="11" text-anchor="end">2026-12-17</text>
+<text x="692" y="292" font-size="11" text-anchor="end">2026-12-18</text>
 </g></svg>
