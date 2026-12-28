@@ -1,13 +1,13 @@
 # India momentum | Forward paper performance
 
-Last verified valuation: **2026-12-24**. Current through the latest signal date.
+Last verified valuation: **2026-12-28**. Current through the latest signal date.
 
 | Metric | Value |
 |---|---:|
-| Paper return since baseline | -3.50% |
-| Nifty 500 price return since baseline | -2.98% |
-| Paper maximum drawdown across recorded marks | -8.43% |
-| Post-baseline valuations | 18 |
+| Paper return since baseline | -4.17% |
+| Nifty 500 price return since baseline | -2.68% |
+| Paper maximum drawdown across recorded marks | -9.06% |
+| Post-baseline valuations | 19 |
 
 **[Open the interactive performance chart](https://aryan-choudhari.github.io/india-momentum-paper-performance/)** · [Static chart](performance.svg)
 
